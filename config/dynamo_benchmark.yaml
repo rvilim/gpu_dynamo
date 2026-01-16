@@ -1,0 +1,47 @@
+# MagIC Dynamo Benchmark Configuration
+# Mirrors magic/samples/dynamo_benchmark/input.nml
+
+grid:
+  n_r_max: 33          # Radial grid points (outer core)
+  n_cheb_max: 33       # Chebyshev polynomial degree
+  l_max: 16            # Max spherical harmonic degree
+  m_max: 16            # Max spherical harmonic order
+  n_r_ic_max: 17       # Radial points in inner core
+  n_cheb_ic_max: 17    # Chebyshev degree in inner core
+  nalias: 20           # Dealiasing parameter
+  minc: 1              # Basic azimuthal wavenumber
+
+physics:
+  ra: 100000.0         # Rayleigh number (1e5)
+  ek: 0.001            # Ekman number (1e-3)
+  pr: 1.0              # Prandtl number
+  prmag: 5.0           # Magnetic Prandtl number
+  radratio: 0.35       # Radius ratio (r_icb / r_cmb)
+
+boundary_conditions:
+  ktops: 1             # Entropy BC at CMB (1=fixed)
+  kbots: 1             # Entropy BC at ICB (1=fixed)
+  ktopv: 2             # Velocity BC at CMB (2=no-slip)
+  kbotv: 2             # Velocity BC at ICB (2=no-slip)
+
+initial_conditions:
+  l_start_file: false
+  init_b1: 3           # Magnetic field init mode
+  amp_b1: 5.0          # Magnetic field amplitude
+  init_s1: 404         # Entropy init mode (0404 octal = 260 decimal, but kept as 404 for compat)
+  amp_s1: 0.1          # Entropy amplitude
+
+time_stepping:
+  n_time_steps: 1000
+  courfac: 2.5         # Courant factor
+  alffac: 1.0          # Alfvén factor
+  dtmax: 0.0001        # Maximum timestep (1e-4)
+  alpha: 0.6           # Crank-Nicolson parameter (0.5=centered, 1.0=fully implicit)
+  time_scheme: CNAB2   # Time integration scheme (Crank-Nicolson Adams-Bashforth 2)
+
+inner_core:
+  sigma_ratio: 0.0     # Conductivity ratio (0 = insulating)
+  n_rot_ic: 0          # Inner core rotation
+
+mantle:
+  n_rot_ma: 0          # Mantle rotation

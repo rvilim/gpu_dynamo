@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: pydynamo
+Version: 0.1.0
+Summary: PyTorch port of MagIC dynamo simulation
+Requires-Python: >=3.10
+Requires-Dist: torch>=2.0
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: pytest
+Requires-Dist: pyyaml
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ipython; extra == "dev"

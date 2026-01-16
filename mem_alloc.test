@@ -1,0 +1,27 @@
+ !-------------- blocking.f90  -----------------
+       10.496 KiB allocated on rank    0
+  
+ !------------ radial/horizontal ---------------
+      146.746 KiB allocated on rank    0
+  
+ !------------- radialLoop.f90  ----------------
+      352.125 KiB allocated on rank    0
+  
+ !--------------- LMLoop.f90  ------------------
+      771.861 KiB allocated on rank    0
+  
+ !------------ fields/fieldsLast ---------------
+        5.447 MiB allocated on rank    0
+  
+ !----------- communications.f90  --------------
+        1.851 MiB allocated on rank    0
+  
+ !---------------- Total I/O -------------------
+        1.029 MiB allocated on rank    0
+  
+  
+ !==============================================
+ !           TOTAL MEMORY ALLOCATION           !
+ !==============================================
+  
+        9.721 MiB allocated on rank    0
